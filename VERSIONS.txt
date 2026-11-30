@@ -1,2 +1,2 @@
-Riffhammer-mac.dmg    0.1.4 (notarized, macOS 11+)  45cd4a807b4fccce8f43709368e89d61ef7d2d33805f57fa75b69f249032447d
-Riffhammer-Setup.exe  0.1.4                         e5bbab31ee6459a9c6cad75c423c4375419d2ff8a92413c43defdec0ff29bea0
+Riffhammer-mac.dmg    0.1.5 (notarized, macOS 11+)  8edfec3e3e2394ef86702f010619bb504aeef146388d48bfae1b22650ed55e05
+Riffhammer-Setup.exe  0.1.5                         bfc2a81825e5e074bc3c37996da27d5f98f03f81f7a735e83708f203d7418bcb
